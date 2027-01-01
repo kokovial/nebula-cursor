@@ -1,6 +1,6 @@
 # Nebula cursor
 
-> **Moved.** This now lives in [wevial/spectra](https://github.com/wevial/spectra/tree/main/cursors/nebula) with its full history. The demo is at [spectra.kovial.workers.dev/nebula](https://spectra.kovial.workers.dev/nebula/). This repo is archived.
+> **Moved.** This now lives in [kokovial/spectra](https://github.com/kokovial/spectra/tree/main/cursors/nebula) with its full history. The demo is at [spectra.kovial.workers.dev/nebula](https://spectra.kovial.workers.dev/nebula/). This repo is archived.
 
 A fixed, fullscreen WebGL2 nebula you can part with your mouse. The cursor
 bends a displacement field rather than moving color: clouds thin where you
